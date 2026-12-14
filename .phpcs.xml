@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<ruleset name="Advanced Set">
+	<rule ref="EpiphytCodingStandard"/>
+	
+	<config name="testVersion" value="8.1-"/>
+	<config name="minimum_supported_wp_version" value="6.8"/>
+	
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="impressum-plus"/>
+			</property>
+		</properties>
+	</rule>
+	
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="impressum_plus" />
+			</property>
+		</properties>
+	</rule>
+</ruleset>
